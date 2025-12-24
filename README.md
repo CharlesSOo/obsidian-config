@@ -7,7 +7,7 @@ My personal Obsidian vault configuration, including CSS snippets and settings.
 ```
 .obsidian/
 ├── snippets/
-│   └── reflect-footer.css    # Reflect-style backlinks footer
+│   └── backlinks-style.css   # Reflect-style backlinks footer
 ├── appearance.json           # Theme and appearance settings
 ├── app.json                  # App settings
 ├── community-plugins.json    # List of community plugins
@@ -17,15 +17,17 @@ My personal Obsidian vault configuration, including CSS snippets and settings.
 
 ## CSS Snippets
 
-### reflect-footer.css
+### backlinks-style.css
 
 Restyled backlinks footer inspired by [Reflect](https://reflect.app):
 
-- Hides empty backlinks section
+- Hides top-right icons
 - Renames "Linked mentions" to "Incoming Backlinks"
-- Removes borders and cleans up styling
-- Adds chevron collapse icons
-- 12px font size for headers
+- Removes all borders and cleans up styling
+- Adds chevron collapse icons (rotates when collapsed)
+- 12px font size for headers and page titles
+- Bullet points for backlink entries
+- Hover states
 
 ## Installation
 

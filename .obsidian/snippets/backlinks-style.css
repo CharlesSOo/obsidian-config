@@ -1,14 +1,6 @@
 /* =============================================
    Daily Notes Timeline - Backlinks Restyling
-
-   Copy to: <vault>/.obsidian/snippets/
-   Enable in: Settings → Appearance → CSS snippets
    ============================================= */
-
-/* === 0. HIDE BACKLINKS WHEN EMPTY (has "No backlinks found" message) === */
-.embedded-backlinks:has(.search-empty-state) {
-  display: none !important;
-}
 
 /* === 1. HIDE TOP RIGHT ICONS === */
 .embedded-backlinks .nav-buttons-container,
@@ -19,9 +11,8 @@
 }
 
 /* === 2. CHANGE "Linked mentions" TO "Incoming Backlinks" === */
-/* Only target the FIRST .tree-item-self direct child of .backlink-pane (the header) */
 .backlink-pane > .tree-item-self:first-child > .tree-item-inner {
-  font-size: 0 !important; /* Hide original text */
+  font-size: 0 !important;
 }
 
 .backlink-pane > .tree-item-self:first-child > .tree-item-inner::before {
@@ -97,13 +88,6 @@
   transform: rotate(-90deg);
 }
 
-/* Add chevron icon before file titles (e.g., TODO) */
-.backlink-pane .search-result-file-title::before {
-  content: "›";
-  font-size: 14px;
-  margin-right: 4px;
-  color: var(--text-muted);
-}
 
 /* Hide native collapse icons since we're using custom ones */
 .backlink-pane .tree-item-icon.collapse-icon {
@@ -139,9 +123,6 @@
   margin-right: 6px;
   color: var(--text-muted);
 }
-
-
-
 
 /* Match content */
 .embedded-backlinks .search-result-file-match-content,
