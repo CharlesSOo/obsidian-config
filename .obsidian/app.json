@@ -1,0 +1,9 @@
+{
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "Attachments",
+  "promptDelete": false,
+  "uriCallbacks": true,
+  "showLineNumber": false,
+  "strictLineBreaks": false,
+  "showInlineTitle": true
+}

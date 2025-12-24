@@ -1,0 +1,17 @@
+{
+  "cssTheme": "Minimal",
+  "translucency": true,
+  "showViewHeader": true,
+  "accentColor": "#579ce5",
+  "showRibbon": false,
+  "theme": "system",
+  "enabledCssSnippets": [
+    "hyphen-lists",
+    "daily-notes-backlinks",
+    "reflect-footer"
+  ],
+  "interfaceFontFamily": "Inter",
+  "textFontFamily": "Inter",
+  "monospaceFontFamily": "",
+  "nativeMenus": false
+}

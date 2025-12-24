@@ -1,0 +1,157 @@
+/* =============================================
+   Daily Notes Timeline - Backlinks Restyling
+
+   Copy to: <vault>/.obsidian/snippets/
+   Enable in: Settings → Appearance → CSS snippets
+   ============================================= */
+
+/* === 0. HIDE BACKLINKS WHEN EMPTY (has "No backlinks found" message) === */
+.embedded-backlinks:has(.search-empty-state) {
+  display: none !important;
+}
+
+/* === 1. HIDE TOP RIGHT ICONS === */
+.embedded-backlinks .nav-buttons-container,
+.backlink-pane .nav-buttons-container,
+.embedded-backlinks .backlink-pane-header-icon-container,
+.backlink-pane .backlink-pane-header-icon-container {
+  display: none !important;
+}
+
+/* === 2. CHANGE "Linked mentions" TO "Incoming Backlinks" === */
+/* Only target the FIRST .tree-item-self direct child of .backlink-pane (the header) */
+.backlink-pane > .tree-item-self:first-child > .tree-item-inner {
+  font-size: 0 !important; /* Hide original text */
+}
+
+.backlink-pane > .tree-item-self:first-child > .tree-item-inner::before {
+  content: "Incoming Backlinks";
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* === 3. REMOVE ALL BORDER LINES === */
+.embedded-backlinks,
+.backlink-pane {
+  border: none !important;
+}
+
+.embedded-backlinks .tree-item,
+.backlink-pane .tree-item,
+.embedded-backlinks .tree-item-self,
+.backlink-pane .tree-item-self,
+.embedded-backlinks .tree-item-children,
+.backlink-pane .tree-item-children {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove header underline */
+.embedded-backlinks .tree-item-self::after,
+.backlink-pane .tree-item-self::after {
+  display: none !important;
+}
+
+/* Remove borders from search results */
+.embedded-backlinks .search-result,
+.backlink-pane .search-result,
+.embedded-backlinks .search-result-container,
+.backlink-pane .search-result-container,
+.embedded-backlinks .search-result-file-matches,
+.backlink-pane .search-result-file-matches,
+.embedded-backlinks .search-result-file-match,
+.backlink-pane .search-result-file-match {
+  border: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+/* === 4. GENERAL STYLING === */
+
+/* Header */
+.embedded-backlinks .tree-item-self,
+.backlink-pane .tree-item-self {
+  background: transparent !important;
+  padding: var(--size-2-2) 0;
+}
+
+/* Header text styling (Incoming Backlinks & Unlinked mentions) */
+.backlink-pane > .tree-item-self > .tree-item-inner {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Add chevron icon before headers (Incoming Backlinks, Unlinked mentions) */
+.backlink-pane > .tree-item-self::before {
+  content: "›";
+  font-size: 14px;
+  margin-right: 4px;
+  color: var(--text-muted);
+  transition: transform 0.15s ease;
+}
+
+/* Rotate chevron when collapsed */
+.backlink-pane > .tree-item-self.is-collapsed::before {
+  transform: rotate(-90deg);
+}
+
+/* Add chevron icon before file titles (e.g., TODO) */
+.backlink-pane .search-result-file-title::before {
+  content: "›";
+  font-size: 14px;
+  margin-right: 4px;
+  color: var(--text-muted);
+}
+
+/* Hide native collapse icons since we're using custom ones */
+.backlink-pane .tree-item-icon.collapse-icon {
+  display: none !important;
+}
+
+/* Source File Title (Page Name) */
+.embedded-backlinks .search-result-file-title,
+.backlink-pane .search-result-file-title {
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--text-accent);
+  background: transparent !important;
+  padding: var(--size-2-2) 0;
+}
+
+.embedded-backlinks .search-result-file-title .tree-item-inner,
+.backlink-pane .search-result-file-title .tree-item-inner {
+  font-size: 12px !important;
+}
+
+/* Backlink entries */
+.embedded-backlinks .search-result-file-match,
+.backlink-pane .search-result-file-match {
+  padding: var(--size-2-1) 0;
+  margin: 0;
+}
+
+/* Add bullet point */
+.embedded-backlinks .search-result-file-match::before,
+.backlink-pane .search-result-file-match::before {
+  content: "•";
+  margin-right: 6px;
+  color: var(--text-muted);
+}
+
+
+
+
+/* Match content */
+.embedded-backlinks .search-result-file-match-content,
+.backlink-pane .search-result-file-match-content {
+  background: transparent !important;
+}
+
+/* Hover states */
+.embedded-backlinks .search-result-file-match:hover,
+.backlink-pane .search-result-file-match:hover {
+  background: var(--background-modifier-hover) !important;
+  border-radius: var(--radius-s);
+}
