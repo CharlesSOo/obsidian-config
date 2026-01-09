@@ -1,0 +1,211 @@
+/* =============================================
+   Apple Notes Style - Mobile Glass UI
+   Mimics Apple Notes' floating icons & glass effect
+   Only applies to mobile devices
+   ============================================= */
+
+/* === MOBILE BOTTOM TOOLBAR - FLOATING GLASS ICONS === */
+
+/* Remove the solid toolbar background, make it transparent */
+.is-mobile .mobile-toolbar {
+  background: transparent !important;
+  border-top: none !important;
+  box-shadow: none !important;
+  padding: 8px 16px 24px 16px !important;
+  gap: 0 !important;
+}
+
+/* Container for toolbar items - create floating pill effect */
+.is-mobile .mobile-toolbar-options-container {
+  background: rgba(255, 255, 255, 0.72) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(20px) !important;
+  backdrop-filter: saturate(180%) blur(20px) !important;
+  border-radius: 22px !important;
+  padding: 6px 12px !important;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.08),
+    0 0 0 0.5px rgba(0, 0, 0, 0.04) !important;
+  gap: 4px !important;
+}
+
+/* Dark mode glass effect */
+.theme-dark.is-mobile .mobile-toolbar-options-container {
+  background: rgba(44, 44, 46, 0.72) !important;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.3),
+    0 0 0 0.5px rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Style individual toolbar buttons */
+.is-mobile .mobile-toolbar-option {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 12px !important;
+  padding: 8px 12px !important;
+  margin: 0 !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.is-mobile .mobile-toolbar-option:active {
+  background: rgba(0, 0, 0, 0.08) !important;
+}
+
+.theme-dark.is-mobile .mobile-toolbar-option:active {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Toolbar icons - Apple Notes style */
+.is-mobile .mobile-toolbar-option svg,
+.is-mobile .mobile-toolbar-option .svg-icon {
+  width: 22px !important;
+  height: 22px !important;
+  stroke-width: 1.5px !important;
+  color: var(--text-muted) !important;
+}
+
+/* New note button (far right) - make it stand out like Apple Notes */
+.is-mobile .mobile-toolbar .clickable-icon:last-child {
+  background: transparent !important;
+  margin-left: auto !important;
+}
+
+/* === MOBILE TOP HEADER - GLASS EFFECT === */
+
+.is-mobile .view-header {
+  background: rgba(255, 255, 255, 0.72) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(20px) !important;
+  backdrop-filter: saturate(180%) blur(20px) !important;
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+.theme-dark.is-mobile .view-header {
+  background: rgba(28, 28, 30, 0.72) !important;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Navigation header (back button area) */
+.is-mobile .workspace-tab-header-container,
+.is-mobile .mod-root .workspace-tab-header-container {
+  background: rgba(255, 255, 255, 0.72) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(20px) !important;
+  backdrop-filter: saturate(180%) blur(20px) !important;
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+.theme-dark.is-mobile .workspace-tab-header-container,
+.theme-dark.is-mobile .mod-root .workspace-tab-header-container {
+  background: rgba(28, 28, 30, 0.72) !important;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Mobile nav bar glass effect */
+.is-mobile .mobile-navbar {
+  background: rgba(255, 255, 255, 0.72) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(20px) !important;
+  backdrop-filter: saturate(180%) blur(20px) !important;
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+.theme-dark.is-mobile .mobile-navbar {
+  background: rgba(28, 28, 30, 0.72) !important;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* === CONTENT AREA ADJUSTMENTS === */
+
+/* Make sure content can scroll behind the glass headers/toolbars */
+.is-mobile .markdown-source-view,
+.is-mobile .markdown-preview-view {
+  padding-bottom: 100px !important; /* Extra space for floating toolbar */
+}
+
+/* === SIDEBAR/DRAWER GLASS EFFECT === */
+
+.is-mobile .workspace-drawer {
+  background: rgba(255, 255, 255, 0.85) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(30px) !important;
+  backdrop-filter: saturate(180%) blur(30px) !important;
+}
+
+.theme-dark.is-mobile .workspace-drawer {
+  background: rgba(28, 28, 30, 0.85) !important;
+}
+
+/* === OVERALL PAGE BACKGROUND === */
+/* Apple Notes uses a warm cream/yellow background - optional */
+/* Uncomment if you want the yellow note paper look */
+
+/*
+.is-mobile .markdown-source-view,
+.is-mobile .markdown-preview-view,
+.is-mobile .workspace-leaf-content {
+  background: rgb(255, 252, 240) !important;
+}
+
+.theme-dark.is-mobile .markdown-source-view,
+.theme-dark.is-mobile .markdown-preview-view,
+.theme-dark.is-mobile .workspace-leaf-content {
+  background: rgb(30, 30, 30) !important;
+}
+*/
+
+/* === FLOATING ACTION BUTTON STYLE (Like Apple's compose button) === */
+
+/* If you use a floating action button plugin, style it like Apple Notes */
+.is-mobile .floating-action-button,
+.is-mobile .cmdr-adder {
+  background: rgba(255, 255, 255, 0.9) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(20px) !important;
+  backdrop-filter: saturate(180%) blur(20px) !important;
+  border-radius: 50% !important;
+  box-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.15),
+    0 0 0 0.5px rgba(0, 0, 0, 0.08) !important;
+}
+
+.theme-dark.is-mobile .floating-action-button,
+.theme-dark.is-mobile .cmdr-adder {
+  background: rgba(44, 44, 46, 0.9) !important;
+  box-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.4),
+    0 0 0 0.5px rgba(255, 255, 255, 0.1) !important;
+}
+
+/* === KEYBOARD TOOLBAR (when keyboard is open) === */
+
+.is-mobile .mobile-toolbar.is-keyboard-open {
+  background: rgba(255, 255, 255, 0.95) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(20px) !important;
+  backdrop-filter: saturate(180%) blur(20px) !important;
+  padding: 4px 8px !important;
+}
+
+.theme-dark.is-mobile .mobile-toolbar.is-keyboard-open {
+  background: rgba(44, 44, 46, 0.95) !important;
+}
+
+/* === ADDITIONAL REFINEMENTS === */
+
+/* Smooth transitions for all glass elements */
+.is-mobile .mobile-toolbar,
+.is-mobile .view-header,
+.is-mobile .mobile-navbar,
+.is-mobile .workspace-drawer {
+  transition: background-color 0.2s ease, backdrop-filter 0.2s ease !important;
+}
+
+/* Hide unnecessary visual clutter */
+.is-mobile .mobile-toolbar::before,
+.is-mobile .mobile-toolbar::after {
+  display: none !important;
+}
+
+/* Clean up borders */
+.is-mobile .workspace-tab-header {
+  border: none !important;
+}
+
+/* Make icons more Apple-like - slightly thinner strokes */
+.is-mobile .clickable-icon svg {
+  stroke-width: 1.6px !important;
+}
